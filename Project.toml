@@ -1,0 +1,13 @@
+name = "KilterTracker"
+uuid = "4499a226-88c1-48f7-8e82-83a8033437c0"
+authors = ["Mario Raeth <m.raeth@gmail.com>"]
+version = "1.0.0-DEV"
+
+[compat]
+julia = "1.10"
+
+[extras]
+Test = "8dfed614-e22c-5e08-85e1-65c5234f0b40"
+
+[targets]
+test = ["Test"]
